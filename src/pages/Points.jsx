@@ -41,7 +41,7 @@ export default function Points() {
         if (!cancelled) setStudents(data.map((s, i) => ({ ...s, id: `${i}-${s.name}` })))
       } catch (err) {
         console.error('Failed to load student data:', err)
-        if (!cancelled) setError('Standings are unavailable right now. Sign in to your school Google account and reload.')
+        if (!cancelled) setError('Standings are unavailable right now. Please reload the page or try again later.')
       } finally {
         if (!cancelled) setLoading(false)
       }
